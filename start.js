@@ -1,7 +1,7 @@
 // One static entry point: the marketplace, tool pages and feed share a single bundle.
 (() => {
-  // Direct opens of the extracted kit should match the guided preview.
-  if (!location.hash && !location.search) history.replaceState(null, "", "#/video-presets");
+  // A bare address (or an empty "#/") opens on the feed, the front door of this build.
+  if (location.hash.length < 3) history.replaceState(null, "", location.pathname + location.search + "#/feed");
   // Links from the original kit carried ?sample=1; the tool pages no longer need it.
   const url = new URL(location.href);
   if (url.search) {
