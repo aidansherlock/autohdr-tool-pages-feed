@@ -9,7 +9,7 @@
     history.replaceState(history.state, "", url);
   }
   document.getElementById("sample")?.remove();
-  for (const file of ["editor-base.css", "editor.css"]) {
+  for (const file of ["editor-theme.css", "editor.css"]) {
     const link = document.createElement("link");
     link.rel = "stylesheet";
     link.href = file;

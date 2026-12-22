@@ -3,7 +3,7 @@
 }
 
 [aria-disabled="true"]:focus-visible {
-  outline: 2px solid var(--mint, #30d4f1);
+  outline: 2px solid var(--mint, #ff4d1c);
   outline-offset: 2px;
 }
 
