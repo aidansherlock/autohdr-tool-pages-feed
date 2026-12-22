@@ -1,21 +1,19 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- App links (index.html#/feed and the like) from before the app moved to app.html still work. -->
-    <script>if (location.hash.startsWith("#/")) location.replace("app.html" + location.search + location.hash);</script>
-    <title>AutoHDR | Real estate photo editing</title>
-    <meta name="description" content="Studio-grade real estate photo editing. Upload a shoot and get consistent architectural photography back, with no other software." />
-    <meta name="theme-color" content="#121316" />
-    <link rel="icon" href="brand/autohdr.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="site.css" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script src="site.js"></script>
-  </body>
+<html lang="en" class="geist_6d0feee9-module__x6aBla__variable antialiased">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file:; img-src 'self' file: data: blob:; media-src 'self' file: data: blob: https://autohdr-bounty-demo.vercel.app/interviews/; form-action 'none'; base-uri 'none'">
+  <title>AutoHDR | Edit</title>
+  <link rel="icon" href="brand/autohdr.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="demo-hint.css">
+  <script src="demo-hint.js" defer></script>
+  <script src="start.js" defer></script>
+</head>
+<body class="relative flex min-h-full flex-col">
+  <div id="demo-hint" role="tooltip" hidden>Disabled for demo UI</div>
+  <div id="editor"></div>
+</body>
 </html>
